@@ -61,12 +61,10 @@ CREATE TABLE arrepentimientos (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 INSERT INTO productos (id,tipo,nombre,precio,foto) VALUES
-(1,'remera','Remera Camo Celeste 3232',16000,'img/merch-1.jpg'),
-(2,'remera','Remera Camo Violeta 3279',18000,'img/merch-2.jpg'),
-(3,'remera','Remera Camo Oro Internacional',20000,'img/merch-3.jpg'),
-(4,'campera','Campera Camo Azul 3232',30000,'img/merch-4.jpg'),
-(5,'campera','Hoodie Camo Violeta Internacional',40000,'img/merch-5.jpg'),
-(6,'campera','Campera Camo Oro 3279',50000,'img/merch-6.jpg'),
-(7,'pantalon','Jogger Camo Azul 3232',20000,'img/merch-7.jpg'),
-(8,'pantalon','Cargo Camo Celeste 3279',30000,'img/merch-8.jpg'),
-(9,'pantalon','Pantalón Camo Violeta Internacional',40000,'img/merch-9.jpg');
+(1,'remera','remera_3232',16000,'img/merch-1.jpg'),
+(2,'remera','remera_3279',18000,'img/merch-2.jpg'),
+(3,'remera','camperaStylo3232',30000,'img/merch-3.jpg'),
+(4,'hoodie','hoodieInternacional',40000,'img/merch-4.jpg'),
+(5,'campera','campera_Camo',50000,'img/merch-5.jpg'),
+(6,'joggin','joggin_internacional',20000,'img/merch-6.jpg'),
+(7,'pantalon','pantalon3279',30000,'img/merch-7.jpg'),
